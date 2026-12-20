@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nyihara School Login</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="account-page">
+    <header class="account-header">
+        <a class="brand" href="home.html">Nyihara School</a>
+        <nav class="account-nav" aria-label="Main navigation">
+            <a href="home.html">Home</a>
+            <a class="active" href="login.html">Login</a>
+            <a href="register.html">Register</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main class="account-main">
+        <section class="account-card" aria-labelledby="login-title">
+            <p class="eyebrow">Welcome back</p>
+            <h1 id="login-title">Login</h1>
+            <form class="account-form" action="home.html">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" placeholder="Enter your username" required>
+
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Enter your password" required>
+
+                <div class="form-help">
+                    <a href="forgot-password.html">Forgot password?</a>
+                </div>
+
+                <button type="submit">Login</button>
+            </form>
+            <p class="account-switch">New student or visitor? <a href="register.html">Create an account</a></p>
+        </section>
+    </main>
+</body>
+</html>

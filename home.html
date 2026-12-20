@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Welcome to Nyihara School. Learn about our school, academics, and admissions.">
+    <title>Nyihara School</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        :root {
+            --ink: #17333b;
+            --muted: #52666a;
+            --teal: #167c79;
+            --teal-dark: #105b59;
+            --paper: #fff;
+            --line: #d7e1df;
+        }
+
+        body {
+            color: var(--ink);
+            font-family: "Trebuchet MS", Arial, sans-serif;
+        }
+
+        .site-header,
+        .page-content,
+        .site-footer {
+            width: min(1080px, calc(100% - 40px));
+            margin: 0 auto;
+        }
+
+        .site-header {
+            min-height: 76px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .brand {
+            color: var(--teal-dark);
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 24px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .site-nav {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+        }
+
+        .site-nav a {
+            color: var(--ink);
+            font-size: 14px;
+            text-decoration: none;
+        }
+
+        .site-nav a:hover,
+        .site-nav a:focus-visible {
+            color: var(--teal-dark);
+            text-decoration: underline;
+        }
+
+        .site-nav .nav-action,
+        .primary-action {
+            display: inline-block;
+            border-radius: 4px;
+            background: var(--teal-dark);
+            color: white;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .site-nav .nav-action {
+            padding: 11px 16px;
+        }
+
+        .primary-action {
+            padding: 14px 20px;
+        }
+
+        .site-nav .nav-action:hover,
+        .primary-action:hover {
+            background: #0a4947;
+        }
+
+        .hero {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 48px;
+            padding: 54px 0 58px;
+        }
+
+        .eyebrow {
+            margin: 0 0 12px;
+            color: var(--teal-dark);
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            text-align: left;
+            text-transform: uppercase;
+        }
+
+        .hero h1 {
+            margin: 0 0 18px;
+            padding: 0;
+            color: var(--ink);
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 42px;
+            font-weight: normal;
+            line-height: 1.15;
+            text-align: left;
+            text-transform: none;
+        }
+
+        .hero-copy {
+            max-width: 470px;
+            margin: 0 0 26px;
+            color: var(--muted);
+            font-size: 17px;
+            line-height: 1.7;
+            text-align: left;
+        }
+
+        .hero-image {
+            display: block;
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            border-radius: 6px;
+            object-fit: cover;
+        }
+
+        .directory {
+            padding: 34px 0 42px;
+            border-top: 1px solid var(--line);
+        }
+
+        .section-heading {
+            margin: 0 0 8px;
+            color: var(--ink);
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 28px;
+            font-weight: normal;
+        }
+
+        .section-copy {
+            margin: 0 0 22px;
+            color: var(--muted);
+            font-size: 15px;
+            line-height: 1.6;
+            text-align: left;
+        }
+
+        .school-pillars {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px 24px;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .school-pillars li {
+            padding: 14px 0;
+            border-bottom: 1px solid var(--line);
+            font-size: 15px;
+        }
+
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+            padding: 32px 0 40px;
+            border-top: 1px solid var(--line);
+        }
+
+        .step-number {
+            margin: 0 0 10px;
+            color: var(--teal-dark);
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 25px;
+            text-align: left;
+        }
+
+        .steps h3 {
+            margin: 0 0 8px;
+            font-size: 16px;
+        }
+
+        .steps p:not(.step-number) {
+            margin: 0;
+            color: var(--muted);
+            font-size: 14px;
+            line-height: 1.6;
+            text-align: left;
+        }
+
+        .site-footer {
+            padding: 18px 0 24px;
+            border-top: 1px solid var(--line);
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        @media (max-width: 680px) {
+            .site-header,
+            .page-content,
+            .site-footer {
+                width: min(100% - 28px, 520px);
+            }
+
+            .site-header {
+                min-height: 68px;
+            }
+
+            .site-nav {
+                gap: 14px;
+            }
+
+            .site-nav a:not(.nav-action) {
+                display: none;
+            }
+
+            .hero {
+                grid-template-columns: 1fr;
+                gap: 26px;
+                padding: 38px 0 40px;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            .school-pillars {
+                grid-template-columns: 1fr 1fr;
+                gap: 0 16px;
+            }
+
+            .steps {
+                grid-template-columns: 1fr;
+                gap: 22px;
+            }
+        }
+
+        @media (max-width: 380px) {
+            .school-pillars {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .information-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 32px;
+            margin: 0 0 40px;
+        }
+
+        .information-card {
+            padding: 24px;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            background: var(--paper);
+        }
+
+        .text-action {
+            display: inline-block;
+            margin-top: 12px;
+            color: var(--teal);
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .text-action:hover {
+            text-decoration: underline;
+        }
+
+        .registration-list {
+            margin: 0;
+            padding-left: 20px;
+            list-style-position: inside;
+        }
+
+        .school-view {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            margin: 0 0 40px;
+        }
+
+        .school-view img {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 8px;
+            object-fit: cover;
+        }
+
+        .organization {
+            margin: 0 0 40px;
+        }
+
+        .organization-chart {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .organization-node {
+            padding: 12px;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            background: var(--paper);
+        }
+
+        .organization-line {
+            height: 20px;
+            margin: 0 auto;
+            border-left: 1px solid var(--line);
+        }
+
+        .organization-branches {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            padding-left: 20px;
+        }
+
+        @media (max-width: 680px) {
+            .information-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .school-view {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="home.html">Nyihara School</a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="#about">About</a>
+            <a href="#location">Location</a>
+            <a href="#environment">Environment</a>
+            <a href="#organization">Organization</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+            <a href="contact.html">Contact</a>
+            <a class="nav-action" href="#admissions-overview">Join</a>
+        </nav>
+    </header>
+
+    <main class="page-content">
+        <section class="hero" id="about" aria-labelledby="page-title">
+            <div>
+                <p class="eyebrow">Welcome to Nyihara</p>
+                <h1 id="page-title">Learn. Grow. Belong.</h1>
+                <p class="hero-copy">Nyihara School is a place for students to build knowledge, confidence, and a bright future.</p>
+                <a class="primary-action" href="#admissions-overview">Explore admissions</a>
+            </div>
+            <div class="hero-image slideshow" aria-label="Nyihara School picture slideshow">
+                <img src="kg.png" alt="Nyihara School grounds">
+                <img src="hg.png" alt="School building">
+                <img src="mn.png" alt="Nyihara school activities">
+                <img src="tp.png" alt="School campus">
+                <img src="tz.png" alt="School environment">
+            </div>
+        </section>
+
+        <section class="directory" id="academics" aria-labelledby="academics-title">
+            <h2 class="section-heading" id="academics-title">A strong foundation for every learner</h2>
+            <p class="section-copy">At Nyihara, learning is about more than lessons. It is a journey of discovery, personal growth, and shared achievement.</p>
+            <ul class="school-pillars">
+                <li>Knowledge and understanding</li>
+                <li>Curiosity and discovery</li>
+                <li>Confidence and independence</li>
+                <li>Respect and responsibility</li>
+                <li>Friendship and community</li>
+                <li>Skills for the future</li>
+            </ul>
+        </section>
+
+        <section class="steps" id="admissions-overview" aria-label="Admissions information">
+            <article>
+                <p class="step-number">01</p>
+                <h3>Discover Nyihara</h3>
+                <p>Learn about the school and the opportunities available to students.</p>
+            </article>
+            <article>
+                <p class="step-number">02</p>
+                <h3>Ask about admissions</h3>
+                <p>Contact the school for current entry requirements, availability, and important dates.</p>
+            </article>
+            <article>
+                <p class="step-number">03</p>
+                <h3>Plan your next step</h3>
+                <p>The school can guide families through the application process and the information they need.</p>
+            </article>
+        </section>
+
+        <section class="information-grid" id="location" aria-labelledby="location-title">
+            <article class="information-card">
+                <p class="eyebrow">School Location</p>
+                <h2 class="section-heading" id="location-title">Nyihara Secondary School</h2>
+                <p class="section-copy">Nyihara Secondary School is in Mara Region, Tanzania. It offers ordinary-level secondary education and has the NECTA registration number S2289.</p>
+                <a class="text-action" href="https://www.google.com/maps/search/?api=1&query=Nyihara+Secondary+School+Mara+Tanzania" target="_blank" rel="noopener noreferrer">Open location in Google Maps</a>
+            </article>
+
+            <article class="information-card" id="admissions">
+                <p class="eyebrow">How to Join</p>
+                <h2 class="section-heading">Registration Steps</h2>
+                <ol class="registration-list">
+                    <li><strong>Ask the school office</strong> for current classes, forms, fees, and opening dates.</li>
+                    <li><strong>Prepare your documents:</strong> birth certificate, previous school reports, transfer letter where required, and ID photos.</li>
+                    <li><strong>Complete the admission form</strong> and submit the requested documents before the deadline.</li>
+                    <li><strong>Wait for confirmation</strong> of acceptance, required payments, school uniform, and reporting date.</li>
+                </ol>
+            </article>
+        </section>
+
+        <section class="school-view" aria-labelledby="school-view-title">
+            <div>
+                <p class="eyebrow">How the School Looks</p>
+                <h2 class="section-heading" id="school-view-title">A welcoming learning environment</h2>
+                <p class="section-copy">The school community provides classrooms, teaching areas, an assembly environment, sports and outdoor spaces, and places where students meet and learn together.</p>
+            </div>
+            <img src="hg.png" alt="View of Nyihara Secondary School">
+        </section>
+
+        <section class="environment-gallery" id="environment" aria-labelledby="environment-title">
+            <p class="eyebrow">School Environment</p>
+            <h2 class="section-heading" id="environment-title">Explore Nyihara School</h2>
+            <p class="section-copy">A bright learning community with school buildings, open grounds, and spaces for students to learn and grow.</p>
+            <div class="environment-images">
+                <figure>
+                    <img src="kg.png" alt="Nyihara school grounds">
+                    <figcaption>School Grounds</figcaption>
+                </figure>
+                <figure>
+                    <img src="hg.png" alt="Nyihara school building">
+                    <figcaption>School Buildings</figcaption>
+                </figure>
+                <figure>
+                    <img src="mn.png" alt="School activities">
+                    <figcaption>Student Activities</figcaption>
+                </figure>
+                <figure>
+                    <img src="tz.png" alt="Nyihara school environment">
+                    <figcaption>Learning Environment</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="organization" id="organization" aria-labelledby="organization-title">
+            <p class="eyebrow">Organization Structure</p>
+            <h2 class="section-heading" id="organization-title">School leadership and support</h2>
+            <div class="organization-chart">
+                <div class="organization-node main-node">School Management</div>
+                <div class="organization-line" aria-hidden="true"></div>
+                <div class="organization-branches">
+                    <article class="organization-node"><strong>Head of School</strong><span>Overall leadership</span></article>
+                    <article class="organization-node"><strong>Academic Department</strong><span>Heads of subjects and teachers</span></article>
+                    <article class="organization-node"><strong>Administration</strong><span>Records and student services</span></article>
+                    <article class="organization-node"><strong>Student Guidance</strong><span>Welfare and discipline</span></article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Nyihara School</p>
+    </footer>
+</body>
+</html>

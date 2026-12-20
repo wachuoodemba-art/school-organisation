@@ -1,0 +1,542 @@
+body{
+    background-color: #edfdfb;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+
+}
+h1{
+    text-align: center;
+    color: darkblue;
+    padding: 20px;
+    text-transform: capitalize;
+}
+p{
+    text-align: center;
+    font-size: 18px;
+color: rgb(61, 87, 59);}
+.navigation{
+    background-color: rgb(69, 170, 184);
+    color: white;
+    padding: 30px;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: nowrap;
+}
+    .navigation-link{
+     
+        display: flex;
+        gap: 20px;
+        align-items: center;
+        justify-content: space-between;
+
+    }
+    .navigation-link a{
+        background-color: white;
+        color: darkblue;
+        border-radius: 5px;
+        padding: 5px 12px;
+        text-decoration: none;
+    
+        
+           
+    }
+    .navigation-link a:hover{
+        background-color: orange;
+        color: white;
+        cursor: pointer;
+    
+    }
+    .register-form{
+        background-color: rgb(69, 170, 184);
+ 
+        border-radius: 30px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 20px;
+        margin-top: 20px;
+        width: 400px;
+        height: 400px;
+        margin-left: auto;
+        margin-right: auto;
+        
+
+
+    }
+    .form{
+        background-color: rgb(69, 170, 184);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content:space-between;
+        gap: 10px;
+        font-family: 'Times New Roman', Times, serif;
+        font-size: 16px;
+      
+    
+    }
+    .form input{
+        border-radius: 5px;
+        background-color: white;
+        font-weight: bold;
+        padding:5px 10px;
+        align-items: center;
+        font-family: 'Times New Roman', Times, serif;
+        font-size: 16px;}
+        input[type="submit"]{
+            background-color: rgb(34, 161, 34);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .location-list{
+            background-color: white;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bold;
+            text-align: start;
+            margin-left: 2px;
+            
+
+        }
+        
+    .table{
+        background-color: rgb(16, 175, 175);
+
+    }
+    .tr{
+        color: white;
+        font-weight: bold;
+        text-align: center;
+    }
+
+/* Home page picture slideshow */
+.slideshow {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+}
+
+.slideshow img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    animation: schoolSlideshow 20s infinite;
+}
+
+.slideshow img:nth-child(1) { animation-delay: 0s; }
+.slideshow img:nth-child(2) { animation-delay: 4s; }
+.slideshow img:nth-child(3) { animation-delay: 8s; }
+.slideshow img:nth-child(4) { animation-delay: 12s; }
+.slideshow img:nth-child(5) { animation-delay: 16s; }
+
+@keyframes schoolSlideshow {
+    0% { opacity: 0; }
+    5% { opacity: 1; }
+    20% { opacity: 1; }
+    25% { opacity: 0; }
+    100% { opacity: 0; }
+}
+
+/* Shared contact page styles */
+body {
+    box-sizing: border-box;
+}
+
+.contact-page {
+    min-height: 100vh;
+}
+
+.contact-card {
+    width: min(600px, calc(100% - 40px));
+    margin: 60px auto;
+    padding: 36px;
+    border-radius: 14px;
+    background: white;
+    box-shadow: 0 10px 30px rgba(23, 51, 59, 0.12);
+}
+
+.contact-card a {
+    display: inline-block;
+    margin: 8px 8px 8px 0;
+    color: #105b59;
+    font-weight: bold;
+}
+
+.contact-card .school-link {
+    padding: 12px 18px;
+    border-radius: 6px;
+    background: #105b59;
+    color: white;
+    text-decoration: none;
+}
+
+/* Nyihara information sections */
+.information-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    padding: 38px 0;
+    border-top: 1px solid #d7e1df;
+}
+
+.information-card {
+    padding: 28px;
+    border: 1px solid #d7e1df;
+    border-radius: 8px;
+    background: white;
+}
+
+.text-action {
+    color: #105b59;
+    font-weight: bold;
+}
+
+.registration-list {
+    margin: 0;
+    padding-left: 22px;
+    color: #52666a;
+    line-height: 1.7;
+}
+
+.registration-list li {
+    margin-bottom: 10px;
+}
+
+.registration-list strong {
+    color: #17333b;
+}
+
+.school-view {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 36px;
+    padding: 38px 0;
+    border-top: 1px solid #d7e1df;
+}
+
+.school-view img {
+    width: 100%;
+    height: 300px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.organization {
+    padding: 38px 0 50px;
+    border-top: 1px solid #d7e1df;
+}
+
+.organization-chart {
+    max-width: 900px;
+    margin: 24px auto 0;
+    text-align: center;
+}
+
+.organization-node {
+    display: flex;
+    flex-direction: column;
+    min-height: 78px;
+    justify-content: center;
+    padding: 14px;
+    border: 1px solid #b9cfcc;
+    border-radius: 8px;
+    background: #eef6f5;
+    color: #17333b;
+}
+
+.organization-node span {
+    margin-top: 6px;
+    color: #52666a;
+    font-size: 13px;
+}
+
+.main-node {
+    max-width: 220px;
+    margin: 0 auto;
+    background: #105b59;
+    color: white;
+    font-weight: bold;
+}
+
+.organization-line {
+    width: 2px;
+    height: 24px;
+    margin: 0 auto;
+    background: #82aaa6;
+}
+
+.organization-branches {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+@media (max-width: 680px) {
+    .information-grid,
+    .school-view {
+        grid-template-columns: 1fr;
+    }
+
+    .organization-branches {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .account-header {
+        width: calc(100% - 28px);
+        min-height: 68px;
+    }
+
+    .account-nav {
+        gap: 4px;
+    }
+
+    .account-nav a {
+        font-size: 14px;
+    }
+
+    .account-card {
+        padding: 24px;
+    }
+
+    .environment-images {
+        grid-template-columns: 1fr;
+    }
+
+    .environment-images img {
+        height: 220px;
+    }
+}
+
+@media (max-width: 380px) {
+    .organization-branches {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .slideshow img {
+        animation: none;
+        opacity: 0;
+    }
+
+    .slideshow img:first-child {
+        opacity: 1;
+    }
+}
+
+/* Shared account pages */
+.account-page {
+    min-height: 100vh;
+    background: #edf4f3;
+}
+
+.account-header {
+    width: min(1080px, calc(100% - 40px));
+    min-height: 76px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.account-nav {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.account-nav a {
+    padding: 8px 10px;
+    border-radius: 5px;
+    color: #17333b;
+    text-decoration: none;
+}
+
+.account-nav a:hover,
+.account-nav a.active {
+    background: #105b59;
+    color: white;
+}
+
+.account-main {
+    min-height: calc(100vh - 76px);
+    display: grid;
+    place-items: center;
+    padding: 30px 20px 50px;
+}
+
+.account-card {
+    width: min(440px, 100%);
+    box-sizing: border-box;
+    padding: 32px;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 12px 35px rgba(23, 51, 59, 0.12);
+}
+
+.account-card h1 {
+    margin: 0 0 22px;
+    padding: 0;
+}
+
+.account-card.contact-card {
+    width: min(620px, 100%);
+}
+
+.account-card.contact-card p {
+    text-align: left;
+}
+
+.account-form {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.account-form label {
+    color: #17333b;
+    font-weight: bold;
+}
+
+.account-form input,
+.account-form select {
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 8px;
+    padding: 12px;
+    border: 1px solid #b9c9c7;
+    border-radius: 6px;
+    background: white;
+    font: inherit;
+}
+
+.account-form input:focus,
+.account-form select:focus {
+    outline: 3px solid rgba(22, 124, 121, 0.18);
+    border-color: #167c79;
+}
+
+.account-form button,
+.contact-actions a {
+    border: none;
+    border-radius: 6px;
+    background: #105b59;
+    color: white;
+    cursor: pointer;
+    font: inherit;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+}
+
+.account-form button {
+    margin-top: 8px;
+    padding: 12px;
+}
+
+.account-form button:hover,
+.contact-actions a:hover {
+    background: #0a4947;
+}
+
+.form-help {
+    text-align: right;
+}
+
+.form-help a,
+.account-switch a {
+    color: #105b59;
+    font-weight: bold;
+}
+
+.account-switch {
+    margin: 18px 0 0;
+    text-align: center;
+}
+
+.contact-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.contact-actions a {
+    padding: 12px 16px;
+}
+
+/* School environment gallery */
+.environment-gallery {
+    padding: 38px 0;
+    border-top: 1px solid #d7e1df;
+}
+
+.environment-images {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.environment-images figure {
+    margin: 0;
+    overflow: hidden;
+    border: 1px solid #d7e1df;
+    border-radius: 8px;
+    background: white;
+}
+
+.environment-images img {
+    display: block;
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.environment-images figcaption {
+    padding: 12px;
+    color: #17333b;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Aqua and white account-page theme */
+.account-page {
+    background: #7ff5e5;
+}
+
+.account-header {
+    width: 100%;
+    min-height: 76px;
+    padding: 0 max(20px, calc((100% - 1080px) / 2));
+    box-sizing: border-box;
+    background: white;
+}
+
+.account-card {
+    background: white;
+}
+
+.account-main {
+    background: #7ff5e5;
+}
+
+.account-form button,
+.contact-actions a {
+    background: #168f96;
+}
+
+.account-form button:hover,
+.contact-actions a:hover {
+    background: #0d7379;
+}
+
+
+
